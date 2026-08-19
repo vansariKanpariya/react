@@ -1,0 +1,28 @@
+body{
+  font-family: sans-serif;
+  background-color: lightslategray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: full;
+  
+}
+h1{
+  background-color: whitesmoke;
+  padding: 10px 80px;
+  width: fit-content;
+  font-size: 100px;
+  border-radius: 80px;
+  margin: 10px;
+  margin-left: 100px;
+}
+
+button{
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: whitesmoke;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+}

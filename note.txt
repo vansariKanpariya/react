@@ -1,0 +1,62 @@
+Library (one perticular features)
+	- GSAP(MOVING ANIMATION)
+	- LENIS(SMOOTH SCROLLING)
+	- ReactJs(Make UI)
+	
+Framework (ready in-built all features)
+	- NextJS
+	- Angular
+	
+	
+++ import/export
+	- default export (any name use when you are importing and default keyword is used when you are exporting)
+	- named export (curly breces required when you import and use name which you write in export file)
+	
+	script.js
+	var h1 = document.createElement('h1')
+	h1.innerHTML = "Hello from JS"
+	document.body.appendChild(h1)
+	//console.log("h1");
+	import a from './app.js'
+	import {name} from './app.js'
+	console.log(name);
+	
+	app.js
+	export const name = "vansari"
+	var a = 20
+	export default a
+	
+++ Real DOM vs Virtual DOM
+	- Real DOM (tree like structue) problem : it reload whole document when you want any changes in one perticular object
+	- Virtual DOM (it make copy of real DOM)
+	
+++ JSX (javascript XML) HTML + Javascript
+
+
+=======================
+ create folder: npm create vite
+ 
+    run : npm run dev
+	
+tailwind css:
+	utilityfirst css framework
+	
+Hooks:
+	special types of functions
+	 
+	 + usestate- manag states like one states to another states like first you enter vansari than enter siya
+	 + useEffect - main function sathe side ma biju task perform thai(API call,DOM manipulation,event listner)
+	 + useRef - DOM element ne select kare (reference leva), mutable value hold karva mate je render trigger na kariye athava DOM access karva
+	 + useContext - globally access karva mate without prop drilling
+	 + useReducer -	complex logic manage karva (redux jaisa chhota version)
+	 + useMemo - memorization (optimization)
+	 + useCallBack - help in optimization
+
+React routing library: 
+	React Routing DOM
+	
+React router:
+	BrowserRouter
+	HashRouter
+	MemoryRouter
+	StaticRouter

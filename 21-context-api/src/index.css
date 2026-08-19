@@ -1,0 +1,29 @@
+*{
+  color: white;
+  font-size: large;
+}
+html,
+body{
+  height:100%;
+  width:100%;
+}
+
+.light{
+   display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color:lightseagreen;
+} 
+
+.dark{
+   display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: darkslategrey;
+}
+.nav2{
+  display:flex;
+  gap: 30px;
+}
